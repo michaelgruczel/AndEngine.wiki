@@ -7,3 +7,5 @@ Build the engine by:
 
     git clone -b GLES2-AnchorCenter https://michaelgruczel@github.com/michaelgruczel/AndEngine.git
     ./gradlew build
+
+Now you can find the artefact under build/outputs/aar/AndEngine-release.aar
