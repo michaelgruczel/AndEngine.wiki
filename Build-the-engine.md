@@ -9,3 +9,20 @@ Build the engine by:
     ./gradlew build
 
 Now you can find the artefact under build/outputs/aar/AndEngine-release.aar
+
+copy it to yoot libs folder and add something like
+
+    repositories {
+        ...
+        flatDir {
+            dirs 'libs'
+        }
+    }
+    ...
+    dependencies {
+        ...
+        compile(name:'AndEngine', ext:'aar')
+         ...
+    }
+
+to your build.gradle
